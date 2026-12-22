@@ -30,7 +30,7 @@ class SyncService : Service() {
         val notif = NotificationCompat.Builder(this, channelId)
             .setContentTitle("Syncing")
             .setContentText("Keeping device up to date")
-            .setSmallIcon(android.R.drawable.ic_menu_sync)
+            .setSmallIcon(android.R.drawable.ic_menu_refresh)
             .build()
         startForeground(1, notif)
 
