@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Device Sync</string>
+    <string name="acc_desc">Device accessibility helper</string>
+</resources>
